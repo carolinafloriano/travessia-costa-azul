@@ -121,79 +121,11 @@ institutional-nautical/
 
 ---
 
-## Como Correr Localmente
+## Acesso ao Site
 
-O site é 100% estático — basta abrir os ficheiros HTML num browser.
+O site está publicado via GitHub Pages e pode ser acedido em:
 
-### Opção 1 — Abrir directamente
-```bash
-# Abrir a página inicial no browser padrão (Linux)
-xdg-open index.html
-
-# macOS
-open index.html
-```
-
-### Opção 2 — Servidor local com Python (recomendado)
-Evita problemas com CORS no mapa e nos scripts:
-
-```bash
-# Python 3
-python3 -m http.server 8080
-
-# Aceder em: http://localhost:8080
-```
-
-### Opção 3 — VS Code Live Server
-Instalar a extensão [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) e clicar em **"Go Live"** na barra de estado.
-
-### Opção 4 — Node.js (npx serve)
-```bash
-npx serve .
-# Aceder em: http://localhost:3000
-```
-
----
-
-## Inicializar Repositório Git e Push para GitHub
-
-### 1. Inicializar o repositório local
-
-```bash
-cd institutional-nautical
-git init
-git add .
-git commit -m "feat: site institucional Travessia Costa Azul 2026"
-```
-
-### 2. Criar repositório no GitHub
-
-Aceder a [github.com/new](https://github.com/new) e criar um repositório chamado `travessia-costa-azul` (ou o nome que preferir), **sem** inicializar com README.
-
-### 3. Ligar e fazer push
-
-```bash
-git remote add origin https://github.com/SEU_UTILIZADOR/travessia-costa-azul.git
-git branch -M main
-git push -u origin main
-```
-
-### 4. Publicar com GitHub Pages (opcional)
-
-No repositório GitHub, aceder a **Settings → Pages → Source** e selecionar `main / root`. O site ficará disponível em:
-
-```
-https://SEU_UTILIZADOR.github.io/travessia-costa-azul/
-```
-
----
-
-## Notas Técnicas
-
-- O mapa (OpenStreetMap iframe) requer ligação à internet.
-- A fonte Google Fonts requer ligação à internet; em modo offline, o browser aplica o fallback (`Georgia, serif` / `sans-serif`).
-- O formulário de contacto **não tem backend** — os dados são apenas validados no cliente e não são enviados para nenhum servidor.
-- Todos os links de redes sociais apontam para `#` (placeholder).
+**[https://carolinafloriano.github.io/travessia-costa-azul/](https://carolinafloriano.github.io/travessia-costa-azul/)**
 
 ---
 
