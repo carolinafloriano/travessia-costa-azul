@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Patrocinadores – Travessia Costa Azul 2026</title>
+  <meta name="description" content="Patrocinadores e parceiros institucionais da Travessia Costa Azul 2026." />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .sponsor-tier {
+      margin-bottom: 4rem;
+    }
+    .sponsor-tier__label {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      font-family: 'Montserrat', sans-serif;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      padding: .35rem 1rem;
+      border-radius: 50px;
+      margin-bottom: 1.75rem;
+    }
+    .sponsor-tier__label--platinum { background: #E8E8F0; color: #4A4A7A; }
+    .sponsor-tier__label--gold     { background: #FFF3D0; color: #7A5A00; }
+    .sponsor-tier__label--silver   { background: #EEF0F2; color: #4A5568; }
+    .sponsor-tier__label--partner  { background: var(--blue-pale); color: var(--blue); }
+
+    .sponsor-grid {
+      display: grid;
+      gap: 1.25rem;
+    }
+    .sponsor-grid--lg  { grid-template-columns: 1fr; }
+    .sponsor-grid--md  { grid-template-columns: repeat(2, 1fr); }
+    .sponsor-grid--sm  { grid-template-columns: repeat(2, 1fr); }
+
+    .sponsor-card {
+      background: var(--white);
+      border: 1px solid var(--gray-light);
+      border-radius: var(--radius-lg);
+      padding: 2rem 1.75rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      transition: var(--transition);
+      gap: 1rem;
+    }
+    .sponsor-card:hover {
+      box-shadow: var(--shadow-lg);
+      border-color: var(--blue-pale);
+      transform: translateY(-3px);
+    }
+    .sponsor-card__logo {
+      width: 80px;
+      height: 80px;
+      background: var(--navy);
+      border-radius: var(--radius-lg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .sponsor-card__logo svg { width: 44px; height: 44px; }
+    .sponsor-card__name {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .sponsor-card__desc {
+      font-size: .875rem;
+      color: var(--text-body);
+      margin: 0;
+      line-height: 1.6;
+    }
+    .sponsor-card__website {
+      font-family: 'Montserrat', sans-serif;
+      font-size: .78rem;
+      font-weight: 600;
+      color: var(--blue);
+      border: 1px solid var(--blue-pale);
+      padding: .3rem .85rem;
+      border-radius: 50px;
+      transition: var(--transition);
+      margin-top: auto;
+    }
+    .sponsor-card__website:hover {
+      background: var(--blue);
+      color: var(--white);
+      border-color: var(--blue);
+    }
+
+    @media (min-width: 640px) {
+      .sponsor-grid--lg { grid-template-columns: repeat(2, 1fr); }
+      .sponsor-grid--sm { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (min-width: 900px) {
+      .sponsor-grid--lg { grid-template-columns: repeat(2, 1fr); }
+      .sponsor-grid--md { grid-template-columns: repeat(3, 1fr); }
+      .sponsor-grid--sm { grid-template-columns: repeat(4, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+<header class="navbar navbar--solid" role="banner">
+  <div class="container">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <svg class="navbar__logo-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="23" stroke="rgba(255,255,255,.25)" stroke-width="1.5"/>
+          <path d="M24 8 L24 36" stroke="#C9A84C" stroke-width="2" stroke-linecap="round"/>
+          <path d="M24 10 L38 30 L24 27 Z" fill="rgba(255,255,255,.85)"/>
+          <path d="M24 16 L12 30 L24 27 Z" fill="rgba(255,255,255,.5)"/>
+          <path d="M8 36 Q24 40 40 36" stroke="rgba(255,255,255,.4)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+        </svg>
+        <div>Travessia Costa Azul<span class="navbar__logo-sub">Regata Internacional</span></div>
+      </a>
+      <nav class="navbar__nav" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="regulamento.html">Regulamento</a>
+        <a href="classificacoes.html">Classificações</a>
+        <a href="equipas.html">Equipas</a>
+        <a href="contactos.html">Contactos</a>
+      </nav>
+      <button class="hamburger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mobile-menu" aria-label="Menu mobile">
+    <a href="index.html">Início</a>
+    <a href="regulamento.html">Regulamento</a>
+    <a href="classificacoes.html">Classificações</a>
+    <a href="equipas.html">Equipas</a>
+    <a href="contactos.html">Contactos</a>
+  </nav>
+</header>
+
+<div class="page-header page-header--alt">
+  <div class="container" style="position:relative;">
+    <p class="page-header__label">Parceiros do Evento</p>
+    <h1 class="page-header__title">Patrocinadores</h1>
+    <p class="page-header__subtitle">A Travessia Costa Azul só é possível graças ao apoio generoso das organizações que acreditam no desporto náutico português.</p>
+  </div>
+</div>
+
+<main>
+<section class="section section--alt">
+  <div class="container">
+
+    <!-- PLATINUM -->
+    <div class="sponsor-tier">
+      <div class="sponsor-tier__label sponsor-tier__label--platinum">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        Patrocinador Platina
+      </div>
+      <div class="sponsor-grid sponsor-grid--lg">
+        <article class="sponsor-card">
+          <div class="sponsor-card__logo">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <rect x="6" y="14" width="36" height="22" rx="3" fill="rgba(255,255,255,.15)" stroke="#C9A84C" stroke-width="1.5"/>
+              <path d="M6 20h36" stroke="#C9A84C" stroke-width="1.5"/>
+              <rect x="10" y="24" width="8" height="6" rx="1" fill="#C9A84C" opacity=".8"/>
+              <rect x="22" y="24" width="16" height="2" rx="1" fill="rgba(255,255,255,.4)"/>
+              <rect x="22" y="28" width="10" height="2" rx="1" fill="rgba(255,255,255,.25)"/>
+            </svg>
+          </div>
+          <p class="sponsor-card__name">Banco Atlântico</p>
+          <p class="sponsor-card__desc">Patrocinador título da Travessia Costa Azul desde 2018. Apoio ao desporto e cultura marítima nacional.</p>
+          <span class="sponsor-card__website">bancoatlantico.pt</span>
+        </article>
+        <article class="sponsor-card">
+          <div class="sponsor-card__logo">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <circle cx="24" cy="24" r="16" stroke="#C9A84C" stroke-width="1.5"/>
+              <path d="M24 10 Q34 20 34 28 Q34 36 24 38 Q14 36 14 28 Q14 20 24 10Z" fill="rgba(255,255,255,.12)"/>
+              <path d="M16 30 Q20 22 24 20 Q28 22 32 30" stroke="#C9A84C" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              <circle cx="24" cy="20" r="3" fill="#C9A84C" opacity=".8"/>
+            </svg>
+          </div>
+          <p class="sponsor-card__name">Oceanus Seguros</p>
+          <p class="sponsor-card__desc">Especialistas em seguros náuticos e marítimos. Seguradora oficial da Travessia Costa Azul.</p>
+          <span class="sponsor-card__website">oceanus-seguros.pt</span>
+        </article>
+      </div>
+    </div>
+
+    <!-- GOLD -->
+    <div class="sponsor-tier">
+      <div class="sponsor-tier__label sponsor-tier__label--gold">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        Patrocinadores Ouro
+      </div>
+      <div class="sponsor-grid sponsor-grid--md">
+        <article class="sponsor-card">
+          <div class="sponsor-card__logo" style="background:var(--navy-mid);">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M24 8 L24 36" stroke="#C9A84C" stroke-width="2" stroke-linecap="round"/>
+              <path d="M24 10 L38 30 L24 27 Z" fill="rgba(255,255,255,.8)"/>
+              <path d="M24 16 L12 30 L24 27 Z" fill="rgba(255,255,255,.45)"/>
+              <path d="M8 36 Q24 40 40 36" stroke="rgba(255,255,255,.5)" stroke-width="2" fill="none" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="sponsor-card__name">Velas Lusitanas</p>
+          <p class="sponsor-card__desc">Fabricante e distribuidora de velas e equipamento náutico de alta performance.</p>
+          <span class="sponsor-card__website">velaslusitanas.pt</span>
+        </article>
+        <article class="sponsor-card">
+          <div class="sponsor-card__logo" style="background:var(--navy-mid);">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <rect x="8" y="28" width="32" height="6" rx="2" fill="rgba(255,255,255,.2)" stroke="#C9A84C" stroke-width="1.5"/>
+              <path d="M12 28 L18 12 L30 12 L36 28" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M18 12 L24 20 L30 12" stroke="rgba(255,255,255,.5)" stroke-width="1" fill="none"/>
+            </svg>
+          </div>
+          <p class="sponsor-card__name">Marina Primus</p>
+          <p class="sponsor-card__desc">Rede de marinas premium na costa portuguesa. Parceiro logístico oficial da regata.</p>
+          <span class="sponsor-card__website">marinaprimus.pt</span>
+        </article>
+        <article class="sponsor-card">
+          <div class="sponsor-card__logo" style="background:var(--navy-mid);">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <circle cx="24" cy="20" r="10" stroke="#C9A84C" stroke-width="1.5" fill="rgba(255,255,255,.08)"/>
+              <path d="M14 20 Q24 14 34 20" stroke="rgba(255,255,255,.5)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              <path d="M10 32 Q24 36 38 32" stroke="#C9A84C" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              <circle cx="24" cy="20" r="3" fill="#C9A84C" opacity=".7"/>
+            </svg>
+          </div>
+          <p class="sponsor-card__name">AquaNav Portugal</p>
+          <p class="sponsor-card__desc">Equipamentos de navegação e meteorologia para vela oceânica. Fornecedor técnico oficial.</p>
+          <span class="sponsor-card__website">aquanav.pt</span>
+        </article>
+      </div>
+    </div>
+
+    <!-- SILVER -->
+    <div class="sponsor-tier">
+      <div class="sponsor-tier__label sponsor-tier__label--silver">Patrocinadores Prata</div>
+      <div class="sponsor-grid sponsor-grid--sm">
+        <article class="sponsor-card" style="padding:1.5rem 1.25rem;">
+          <div class="sponsor-card__logo" style="width:60px;height:60px;background:var(--off-white);border:1px solid var(--gray-light);">
+            <svg viewBox="0 0 48 48" fill="none" width="32" height="32" aria-hidden="true"><path d="M8 24 Q24 10 40 24 Q24 38 8 24Z" stroke="var(--navy)" stroke-width="2" fill="rgba(26,58,92,.08)"/><circle cx="24" cy="24" r="4" fill="var(--navy)"/></svg>
+          </div>
+          <p class="sponsor-card__name" style="font-size:.9rem;">Pescaria do Algarve</p>
+          <p class="sponsor-card__desc" style="font-size:.8rem;">Tradição e qualidade marítima do Sul de Portugal.</p>
+          <span class="sponsor-card__website" style="font-size:.72rem;">pescariaalgarve.pt</span>
+        </article>
+        <article class="sponsor-card" style="padding:1.5rem 1.25rem;">
+          <div class="sponsor-card__logo" style="width:60px;height:60px;background:var(--off-white);border:1px solid var(--gray-light);">
+            <svg viewBox="0 0 48 48" fill="none" width="32" height="32" aria-hidden="true"><rect x="10" y="16" width="28" height="18" rx="3" stroke="var(--navy)" stroke-width="2" fill="rgba(26,58,92,.08)"/><path d="M18 16 V12 Q24 8 30 12 V16" stroke="var(--navy)" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+          </div>
+          <p class="sponsor-card__name" style="font-size:.9rem;">Hotel Cascais Bay</p>
+          <p class="sponsor-card__desc" style="font-size:.8rem;">Alojamento oficial das equipas no porto de partida.</p>
+          <span class="sponsor-card__website" style="font-size:.72rem;">cascaisbay.pt</span>
+        </article>
+        <article class="sponsor-card" style="padding:1.5rem 1.25rem;">
+          <div class="sponsor-card__logo" style="width:60px;height:60px;background:var(--off-white);border:1px solid var(--gray-light);">
+            <svg viewBox="0 0 48 48" fill="none" width="32" height="32" aria-hidden="true"><path d="M24 8 L40 40 L8 40 Z" stroke="var(--navy)" stroke-width="2" fill="rgba(26,58,92,.08)" stroke-linejoin="round"/><circle cx="24" cy="32" r="3" fill="var(--navy)" opacity=".5"/></svg>
+          </div>
+          <p class="sponsor-card__name" style="font-size:.9rem;">RTP Desporto</p>
+          <p class="sponsor-card__desc" style="font-size:.8rem;">Transmissão oficial em direto das largadas e chegadas.</p>
+          <span class="sponsor-card__website" style="font-size:.72rem;">rtp.pt/desporto</span>
+        </article>
+        <article class="sponsor-card" style="padding:1.5rem 1.25rem;">
+          <div class="sponsor-card__logo" style="width:60px;height:60px;background:var(--off-white);border:1px solid var(--gray-light);">
+            <svg viewBox="0 0 48 48" fill="none" width="32" height="32" aria-hidden="true"><circle cx="24" cy="24" r="14" stroke="var(--navy)" stroke-width="2" fill="rgba(26,58,92,.08)"/><path d="M17 24 L22 29 L31 19" stroke="var(--navy)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <p class="sponsor-card__name" style="font-size:.9rem;">Certificados ISO Mar</p>
+          <p class="sponsor-card__desc" style="font-size:.8rem;">Certificação e auditoria de equipamentos náuticos.</p>
+          <span class="sponsor-card__website" style="font-size:.72rem;">isoMar.pt</span>
+        </article>
+      </div>
+    </div>
+
+    <!-- INSTITUTIONAL PARTNERS -->
+    <div class="sponsor-tier" style="margin-bottom:0;">
+      <div class="sponsor-tier__label sponsor-tier__label--partner">Parceiros Institucionais</div>
+      <div style="display:flex;flex-wrap:wrap;gap:1rem;align-items:center;">
+        <div style="background:var(--white);border:1px solid var(--gray-light);border-radius:var(--radius-lg);padding:1rem 1.5rem;font-family:'Montserrat',sans-serif;font-size:.85rem;font-weight:600;color:var(--navy);">Federação Portuguesa de Vela</div>
+        <div style="background:var(--white);border:1px solid var(--gray-light);border-radius:var(--radius-lg);padding:1rem 1.5rem;font-family:'Montserrat',sans-serif;font-size:.85rem;font-weight:600;color:var(--navy);">Câmara Municipal de Cascais</div>
+        <div style="background:var(--white);border:1px solid var(--gray-light);border-radius:var(--radius-lg);padding:1rem 1.5rem;font-family:'Montserrat',sans-serif;font-size:.85rem;font-weight:600;color:var(--navy);">Câmara Municipal de Setúbal</div>
+        <div style="background:var(--white);border:1px solid var(--gray-light);border-radius:var(--radius-lg);padding:1rem 1.5rem;font-family:'Montserrat',sans-serif;font-size:.85rem;font-weight:600;color:var(--navy);">Porto de Sines</div>
+        <div style="background:var(--white);border:1px solid var(--gray-light);border-radius:var(--radius-lg);padding:1rem 1.5rem;font-family:'Montserrat',sans-serif;font-size:.85rem;font-weight:600;color:var(--navy);">Câmara Municipal de Lagos</div>
+        <div style="background:var(--white);border:1px solid var(--gray-light);border-radius:var(--radius-lg);padding:1rem 1.5rem;font-family:'Montserrat',sans-serif;font-size:.85rem;font-weight:600;color:var(--navy);">Turismo de Portugal</div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div style="background:var(--navy);border-radius:var(--radius-lg);padding:3rem 2rem;text-align:center;margin-top:4rem;">
+      <p style="font-family:'Montserrat',sans-serif;font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:.75rem;">Torne-se Parceiro</p>
+      <h2 style="color:var(--white);font-size:1.5rem;margin-bottom:1rem;">Associe a sua marca à excelência náutica</h2>
+      <p style="color:rgba(255,255,255,.75);max-width:520px;margin:0 auto 2rem;font-size:.95rem;">Contacte-nos para conhecer os nossos pacotes de patrocínio e as oportunidades de visibilidade junto de uma audiência apaixonada por desporto e mar.</p>
+      <a href="contactos.html" class="btn btn--primary">Pedir Informações de Patrocínio</a>
+    </div>
+
+  </div>
+</section>
+</main>
+
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="navbar__logo">
+          <svg class="navbar__logo-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="23" stroke="rgba(255,255,255,.2)" stroke-width="1.5"/><path d="M24 8 L24 36" stroke="#C9A84C" stroke-width="2" stroke-linecap="round"/><path d="M24 10 L38 30 L24 27 Z" fill="rgba(255,255,255,.8)"/><path d="M24 16 L12 30 L24 27 Z" fill="rgba(255,255,255,.45)"/><path d="M8 36 Q24 40 40 36" stroke="rgba(255,255,255,.35)" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+          <div>Travessia Costa Azul<span class="navbar__logo-sub">Regata Internacional</span></div>
+        </a>
+        <p>Organizada pelo Clube Náutico de Cascais em parceria com a Federação Portuguesa de Vela, desde 2010.</p>
+        <div class="footer__social">
+          <a href="#" class="social-link" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="#" class="social-link" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" class="social-link" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#0D2336"/></svg></a>
+          <a href="#" class="social-link" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <p class="footer__col-title">Navegação</p>
+        <nav class="footer__links"><a href="index.html">Início</a><a href="regulamento.html">Regulamento</a><a href="classificacoes.html">Classificações</a><a href="equipas.html">Equipas e Embarcações</a><a href="contactos.html">Contactos</a></nav>
+      </div>
+      <div>
+        <p class="footer__col-title">Informação</p>
+        <nav class="footer__links"><a href="politica-privacidade.html">Política de Privacidade</a><a href="termos-condicoes.html">Termos e Condições</a><a href="patrocinadores.html">Patrocinadores</a><a href="acreditacao.html">Acreditação Media</a><a href="contactos.html">Contactos</a></nav>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Travessia Costa Azul. Todos os direitos reservados.</p>
+      <p>Organização: Clube Náutico de Cascais &amp; Federação Portuguesa de Vela</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

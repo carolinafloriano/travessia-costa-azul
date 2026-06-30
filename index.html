@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travessia Costa Azul – Regata Internacional de Vela</title>
+  <meta name="description" content="A maior regata de vela oceânica da costa portuguesa. Três percursos, três portos, uma aventura inesquecível." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar" role="banner">
+  <div class="container">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo" aria-label="Travessia Costa Azul – Início">
+        <svg class="navbar__logo-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="23" stroke="rgba(255,255,255,.25)" stroke-width="1.5"/>
+          <path d="M24 8 L24 36" stroke="#C9A84C" stroke-width="2" stroke-linecap="round"/>
+          <path d="M24 10 L38 30 L24 27 Z" fill="rgba(255,255,255,.85)"/>
+          <path d="M24 16 L12 30 L24 27 Z" fill="rgba(255,255,255,.5)"/>
+          <path d="M8 36 Q24 40 40 36" stroke="rgba(255,255,255,.4)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+        </svg>
+        <div>
+          Travessia Costa Azul
+          <span class="navbar__logo-sub">Regata Internacional</span>
+        </div>
+      </a>
+
+      <nav class="navbar__nav" role="navigation" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="regulamento.html">Regulamento</a>
+        <a href="classificacoes.html">Classificações</a>
+        <a href="equipas.html">Equipas</a>
+        <a href="contactos.html">Contactos</a>
+      </nav>
+
+      <button class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mobile-menu" id="mobileNav" aria-label="Menu mobile">
+    <a href="index.html">Início</a>
+    <a href="regulamento.html">Regulamento</a>
+    <a href="classificacoes.html">Classificações</a>
+    <a href="equipas.html">Equipas</a>
+    <a href="contactos.html">Contactos</a>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<main>
+<section class="hero" aria-labelledby="hero-title">
+
+  <!-- Decorative sailing boat SVG -->
+  <svg class="hero__deco" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+    <path d="M200 50 L200 320" stroke="white" stroke-width="3"/>
+    <path d="M200 60 L350 270 L200 240 Z" fill="white"/>
+    <path d="M200 100 L80 270 L200 240 Z" fill="white"/>
+    <ellipse cx="200" cy="340" rx="120" ry="18" fill="white"/>
+    <path d="M60 370 Q130 340 200 360 Q270 380 340 350" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M40 390 Q140 355 200 375 Q260 395 360 365" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round" opacity=".5"/>
+  </svg>
+
+  <div class="container">
+    <div class="hero__content">
+      <p class="hero__eyebrow">12 – 18 de Setembro de 2026</p>
+      <h1 class="hero__title" id="hero-title">
+        Travessia<br><em>Costa Azul</em>
+      </h1>
+      <p class="hero__subtitle">
+        A regata de vela oceânica que desafia os melhores velejadores da Península Ibérica ao longo de três percursos históricos da costa portuguesa.
+      </p>
+      <div class="hero__dates" aria-label="Datas do evento">
+        <span class="hero__dates-dot" aria-hidden="true"></span>
+        Cascais &nbsp;→&nbsp; Setúbal &nbsp;→&nbsp; Sines &nbsp;→&nbsp; Lagos
+      </div>
+      <div class="hero__actions">
+        <a href="classificacoes.html" class="btn btn--primary">Ver Classificações</a>
+        <a href="regulamento.html" class="btn btn--outline">Regulamento</a>
+      </div>
+
+      <div class="hero__stats" role="list" aria-label="Estatísticas do evento">
+        <div class="hero__stat" role="listitem">
+          <span class="hero__stat-value">150</span>
+          <span class="hero__stat-label">Milhas Náuticas</span>
+        </div>
+        <div class="hero__stat" role="listitem">
+          <span class="hero__stat-value">24</span>
+          <span class="hero__stat-label">Equipas</span>
+        </div>
+        <div class="hero__stat" role="listitem">
+          <span class="hero__stat-value">3</span>
+          <span class="hero__stat-label">Percursos</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero__waves" aria-hidden="true">
+    <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+      <path d="M0,50 C360,100 1080,0 1440,50 L1440,100 L0,100 Z" fill="rgba(255,255,255,.04)"/>
+      <path d="M0,70 C480,20 960,100 1440,60 L1440,100 L0,100 Z" fill="rgba(255,255,255,.06)"/>
+      <path d="M0,88 C360,50 1080,100 1440,75 L1440,100 L0,100 Z" fill="white"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ===== SOBRE O EVENTO ===== -->
+<section class="section" aria-labelledby="sobre-title">
+  <div class="container">
+    <p class="section__label">O Evento</p>
+    <h2 class="section__title" id="sobre-title">Uma Aventura ao Longo da Costa Portuguesa</h2>
+    <p class="section__subtitle">
+      Desde 2010, a Travessia Costa Azul reúne os melhores velejadores ibéricos numa competição de excelência técnica e espírito desportivo.
+    </p>
+
+    <div style="display:grid; grid-template-columns: 1fr; gap: 2rem; max-width: 900px;">
+      <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+        <div style="background: var(--off-white); border-radius: var(--radius-lg); padding: 1.75rem; border: 1px solid var(--gray-light);">
+          <div style="width:44px;height:44px;background:var(--navy);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;margin-bottom:1rem;">
+            <svg width="22" height="22" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2L12 18M12 4L20 16H4L12 4Z" stroke="#C9A84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M5 20Q12 22 19 20" stroke="#C9A84C" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 style="font-size:1rem;margin-bottom:.5rem;">Vela Oceânica</h3>
+          <p style="font-size:.9rem;color:var(--text-body);margin:0;">Competição em águas abertas com ventos atlânticos, testando perícia e resistência das equipas.</p>
+        </div>
+        <div style="background: var(--off-white); border-radius: var(--radius-lg); padding: 1.75rem; border: 1px solid var(--gray-light);">
+          <div style="width:44px;height:44px;background:var(--navy);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;margin-bottom:1rem;">
+            <svg width="22" height="22" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" stroke="#C9A84C" stroke-width="2"/>
+              <path d="M12 8v4l3 3" stroke="#C9A84C" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 style="font-size:1rem;margin-bottom:.5rem;">7 Dias de Regata</h3>
+          <p style="font-size:.9rem;color:var(--text-body);margin:0;">De 12 a 18 de setembro, seis dias de competição intensa com receção final no Porto de Lagos.</p>
+        </div>
+        <div style="background: var(--off-white); border-radius: var(--radius-lg); padding: 1.75rem; border: 1px solid var(--gray-light);">
+          <div style="width:44px;height:44px;background:var(--navy);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;margin-bottom:1rem;">
+            <svg width="22" height="22" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M17 20H7a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v12a2 2 0 01-2 2z" stroke="#C9A84C" stroke-width="2"/>
+              <path d="M9 12h6M9 8h6M9 16h4" stroke="#C9A84C" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 style="font-size:1rem;margin-bottom:.5rem;">Classes IRC e ORC</h3>
+          <p style="font-size:.9rem;color:var(--text-body);margin:0;">Competição separada para embarcações de Classe IRC e ORC, com pontuação pelo sistema por tempo corrigido.</p>
+        </div>
+        <div style="background: var(--off-white); border-radius: var(--radius-lg); padding: 1.75rem; border: 1px solid var(--gray-light);">
+          <div style="width:44px;height:44px;background:var(--navy);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;margin-bottom:1rem;">
+            <svg width="22" height="22" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="#C9A84C" stroke-width="2" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 style="font-size:1rem;margin-bottom:.5rem;">Troféus e Prémios</h3>
+          <p style="font-size:.9rem;color:var(--text-body);margin:0;">Prémios para os três primeiros classificados em cada classe e troféu especial para o skipper mais jovem.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PERCURSOS ===== -->
+<section class="section section--alt" aria-labelledby="percursos-title">
+  <div class="container">
+    <p class="section__label">Os Percursos</p>
+    <h2 class="section__title" id="percursos-title">Três Legs, Três Desafios</h2>
+    <p class="section__subtitle">Cada leg apresenta condições de vento e corrente distintas, exigindo estratégia e adaptação constante.</p>
+
+    <div class="route-cards">
+      <!-- Leg 1 -->
+      <article class="route-card" aria-label="Leg 1 – Cascais a Setúbal">
+        <div class="route-card__header">
+          <span class="route-card__leg">Leg 1</span>
+          <span class="route-card__dist">~42 mn</span>
+        </div>
+        <div class="route-card__body">
+          <div class="route-card__route">
+            <span class="route-card__port">Cascais</span>
+            <span class="route-card__line" aria-hidden="true"></span>
+            <span class="route-card__port">Setúbal</span>
+          </div>
+          <div class="route-card__meta">
+            <div class="route-card__meta-item">
+              <strong>12 Set.</strong>
+              Data de partida
+            </div>
+            <div class="route-card__meta-item">
+              <strong>Est. 7-9h</strong>
+              Duração prevista
+            </div>
+            <div class="route-card__meta-item">
+              <strong>NW-SW</strong>
+              Ventos dominantes
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Leg 2 -->
+      <article class="route-card" aria-label="Leg 2 – Setúbal a Sines">
+        <div class="route-card__header">
+          <span class="route-card__leg">Leg 2</span>
+          <span class="route-card__dist">~52 mn</span>
+        </div>
+        <div class="route-card__body">
+          <div class="route-card__route">
+            <span class="route-card__port">Setúbal</span>
+            <span class="route-card__line" aria-hidden="true"></span>
+            <span class="route-card__port">Sines</span>
+          </div>
+          <div class="route-card__meta">
+            <div class="route-card__meta-item">
+              <strong>14 Set.</strong>
+              Data de partida
+            </div>
+            <div class="route-card__meta-item">
+              <strong>Est. 8-11h</strong>
+              Duração prevista
+            </div>
+            <div class="route-card__meta-item">
+              <strong>N-NW</strong>
+              Ventos dominantes
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Leg 3 -->
+      <article class="route-card" aria-label="Leg 3 – Sines a Lagos">
+        <div class="route-card__header">
+          <span class="route-card__leg">Leg 3</span>
+          <span class="route-card__dist">~57 mn</span>
+        </div>
+        <div class="route-card__body">
+          <div class="route-card__route">
+            <span class="route-card__port">Sines</span>
+            <span class="route-card__line" aria-hidden="true"></span>
+            <span class="route-card__port">Lagos</span>
+          </div>
+          <div class="route-card__meta">
+            <div class="route-card__meta-item">
+              <strong>16 Set.</strong>
+              Data de partida
+            </div>
+            <div class="route-card__meta-item">
+              <strong>Est. 9-12h</strong>
+              Duração prevista
+            </div>
+            <div class="route-card__meta-item">
+              <strong>N-NE</strong>
+              Ventos dominantes
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CALENDÁRIO ===== -->
+<section class="section" aria-labelledby="calendario-title">
+  <div class="container">
+    <p class="section__label">Calendário</p>
+    <h2 class="section__title" id="calendario-title">Datas-Chave</h2>
+    <p class="section__subtitle">Todas as fases do evento, da inscrição à cerimónia de encerramento.</p>
+
+    <div class="timeline">
+      <div class="timeline__item">
+        <div class="timeline__dot" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <div class="timeline__body">
+          <p class="timeline__date">Até 31 de Julho de 2026</p>
+          <p class="timeline__event">Prazo de Inscrição</p>
+          <p class="timeline__desc">Submissão de fichas de inscrição e documentação das embarcações.</p>
+        </div>
+      </div>
+      <div class="timeline__item">
+        <div class="timeline__dot" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="timeline__body">
+          <p class="timeline__date">11 de Setembro de 2026</p>
+          <p class="timeline__event">Medição e Controlo de Material</p>
+          <p class="timeline__desc">Verificação das embarcações e equipamentos de segurança no Porto de Cascais.</p>
+        </div>
+      </div>
+      <div class="timeline__item">
+        <div class="timeline__dot" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M3 21l9-18 9 18M6.5 15h11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="timeline__body">
+          <p class="timeline__date">12 de Setembro de 2026 – 10h00</p>
+          <p class="timeline__event">Partida Leg 1 — Cascais → Setúbal</p>
+          <p class="timeline__desc">Largada ao largo da Marina de Cascais, com percurso de 42 milhas.</p>
+        </div>
+      </div>
+      <div class="timeline__item">
+        <div class="timeline__dot" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M3 21l9-18 9 18M6.5 15h11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="timeline__body">
+          <p class="timeline__date">14 de Setembro de 2026 – 09h00</p>
+          <p class="timeline__event">Partida Leg 2 — Setúbal → Sines</p>
+          <p class="timeline__desc">Largada na Baía de Setúbal, com percurso de 52 milhas até ao porto de Sines.</p>
+        </div>
+      </div>
+      <div class="timeline__item">
+        <div class="timeline__dot" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M3 21l9-18 9 18M6.5 15h11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="timeline__body">
+          <p class="timeline__date">16 de Setembro de 2026 – 10h30</p>
+          <p class="timeline__event">Partida Leg 3 — Sines → Lagos</p>
+          <p class="timeline__desc">O leg final e mais longo, dobrando o cabo de São Vicente rumo ao Algarve.</p>
+        </div>
+      </div>
+      <div class="timeline__item">
+        <div class="timeline__dot" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="timeline__body">
+          <p class="timeline__date">18 de Setembro de 2026 – 19h00</p>
+          <p class="timeline__event">Cerimónia de Encerramento e Entrega de Prémios</p>
+          <p class="timeline__desc">Gala final no Forte Ponta da Bandeira, Lagos.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="navbar__logo" aria-label="Travessia Costa Azul">
+          <svg class="navbar__logo-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <circle cx="24" cy="24" r="23" stroke="rgba(255,255,255,.2)" stroke-width="1.5"/>
+            <path d="M24 8 L24 36" stroke="#C9A84C" stroke-width="2" stroke-linecap="round"/>
+            <path d="M24 10 L38 30 L24 27 Z" fill="rgba(255,255,255,.8)"/>
+            <path d="M24 16 L12 30 L24 27 Z" fill="rgba(255,255,255,.45)"/>
+            <path d="M8 36 Q24 40 40 36" stroke="rgba(255,255,255,.35)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          </svg>
+          <div>Travessia Costa Azul<span class="navbar__logo-sub">Regata Internacional</span></div>
+        </a>
+        <p>Organizada pelo Clube Náutico de Cascais em parceria com a Federação Portuguesa de Vela, desde 2010.</p>
+        <div class="footer__social" aria-label="Redes sociais">
+          <!-- Facebook -->
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <!-- Instagram -->
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+          <!-- YouTube -->
+          <a href="#" class="social-link" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#0D2336"/></svg>
+          </a>
+          <!-- X/Twitter -->
+          <a href="#" class="social-link" aria-label="X (Twitter)">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <p class="footer__col-title">Navegação</p>
+        <nav class="footer__links" aria-label="Links rodapé">
+          <a href="index.html">Início</a>
+          <a href="regulamento.html">Regulamento</a>
+          <a href="classificacoes.html">Classificações</a>
+          <a href="equipas.html">Equipas e Embarcações</a>
+          <a href="contactos.html">Contactos</a>
+        </nav>
+      </div>
+
+      <div>
+        <p class="footer__col-title">Informação</p>
+        <nav class="footer__links" aria-label="Links informação">
+          <a href="politica-privacidade.html">Política de Privacidade</a>
+          <a href="termos-condicoes.html">Termos e Condições</a>
+          <a href="patrocinadores.html">Patrocinadores</a>
+          <a href="acreditacao.html">Acreditação Media</a>
+          <a href="contactos.html">Contactos</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; 2026 Travessia Costa Azul. Todos os direitos reservados.</p>
+      <p>Organização: Clube Náutico de Cascais &amp; Federação Portuguesa de Vela</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

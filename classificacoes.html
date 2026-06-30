@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Classificações – Travessia Costa Azul 2026</title>
+  <meta name="description" content="Tabela de classificações e resultados da Travessia Costa Azul 2026, ordenável por coluna." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar navbar--solid" role="banner">
+  <div class="container">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <svg class="navbar__logo-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="23" stroke="rgba(255,255,255,.25)" stroke-width="1.5"/>
+          <path d="M24 8 L24 36" stroke="#C9A84C" stroke-width="2" stroke-linecap="round"/>
+          <path d="M24 10 L38 30 L24 27 Z" fill="rgba(255,255,255,.85)"/>
+          <path d="M24 16 L12 30 L24 27 Z" fill="rgba(255,255,255,.5)"/>
+          <path d="M8 36 Q24 40 40 36" stroke="rgba(255,255,255,.4)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+        </svg>
+        <div>Travessia Costa Azul<span class="navbar__logo-sub">Regata Internacional</span></div>
+      </a>
+      <nav class="navbar__nav" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="regulamento.html">Regulamento</a>
+        <a href="classificacoes.html">Classificações</a>
+        <a href="equipas.html">Equipas</a>
+        <a href="contactos.html">Contactos</a>
+      </nav>
+      <button class="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-menu" aria-label="Menu mobile">
+    <a href="index.html">Início</a>
+    <a href="regulamento.html">Regulamento</a>
+    <a href="classificacoes.html">Classificações</a>
+    <a href="equipas.html">Equipas</a>
+    <a href="contactos.html">Contactos</a>
+  </nav>
+</header>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="container" style="position:relative;">
+    <p class="page-header__label">Edição 2026 – Resultados Finais</p>
+    <h1 class="page-header__title">Classificações</h1>
+    <p class="page-header__subtitle">Resultados por tempo corrigido. Clique no cabeçalho de qualquer coluna para ordenar.</p>
+  </div>
+</div>
+
+<!-- CONTENT -->
+<main>
+<section class="section" aria-label="Tabela de classificações">
+  <div class="container">
+
+    <!-- LEGEND -->
+    <div style="display:flex;gap:2rem;flex-wrap:wrap;margin-bottom:2.5rem;padding:1.25rem 1.5rem;background:var(--off-white);border-radius:var(--radius-lg);border:1px solid var(--gray-light);">
+      <div style="font-family:'Montserrat',sans-serif;font-size:.78rem;color:var(--text-body);">
+        <strong style="color:var(--navy);">Tempos</strong> em formato h:mm:ss (tempo corrigido)
+      </div>
+      <div style="font-family:'Montserrat',sans-serif;font-size:.78rem;color:var(--text-body);">
+        <strong style="color:var(--navy);">DNF</strong> = Did Not Finish &nbsp;|&nbsp; <strong style="color:var(--navy);">DNS</strong> = Did Not Start
+      </div>
+      <div style="font-family:'Montserrat',sans-serif;font-size:.78rem;color:var(--text-body);">
+        <strong style="color:var(--navy);">Pts</strong> = Sistema de baixa pontuação (menor = melhor)
+      </div>
+      <div style="font-family:'Montserrat',sans-serif;font-size:.78rem;color:var(--text-body);">
+        Última atualização: <strong style="color:var(--navy);">18 Set. 2026 – 23h00</strong>
+      </div>
+    </div>
+
+    <!-- FILTER BAR -->
+    <div class="filter-bar" role="search" aria-label="Filtrar classificações">
+      <input
+        type="search"
+        id="tableSearch"
+        placeholder="Pesquisar equipa, skipper ou embarcação…"
+        aria-label="Pesquisar na tabela"
+      />
+      <select id="classFilter" aria-label="Filtrar por classe">
+        <option value="">Todas as classes</option>
+        <option value="IRC">Classe IRC</option>
+        <option value="ORC">Classe ORC</option>
+        <option value="CRZ">Classe Cruzeiro</option>
+      </select>
+    </div>
+
+    <!-- TABLE - Classe IRC -->
+    <h2 style="font-size:1.1rem;margin-bottom:1rem;color:var(--navy);">Classe IRC</h2>
+    <div class="table-wrapper" style="margin-bottom:3rem;">
+      <table class="results-table" id="resultsTable" aria-label="Classificação Classe IRC">
+        <thead>
+          <tr>
+            <th data-sort="0" scope="col">Pos.</th>
+            <th data-sort="1" scope="col">Equipa</th>
+            <th data-sort="2" scope="col">Embarcação</th>
+            <th data-sort="3" scope="col">Skipper</th>
+            <th data-sort="4" scope="col">Leg 1</th>
+            <th data-sort="5" scope="col">Leg 2</th>
+            <th data-sort="6" scope="col">Leg 3</th>
+            <th data-sort="7" scope="col">Total</th>
+            <th data-sort="8" scope="col">Pts</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-class="IRC">
+            <td class="col-pos"><span class="pos-medal">🥇</span></td>
+            <td><span class="col-team-name">Vento do Norte</span></td>
+            <td class="col-vessel">Estrela Polar</td>
+            <td>António Ferreira</td>
+            <td class="col-time" data-value="428">7:08:22</td>
+            <td class="col-time" data-value="551">9:11:04</td>
+            <td class="col-time" data-value="634">10:34:17</td>
+            <td class="col-total" data-value="1613">26:53:43</td>
+            <td class="col-pts" data-value="3">3</td>
+          </tr>
+          <tr data-class="IRC">
+            <td class="col-pos"><span class="pos-medal">🥈</span></td>
+            <td><span class="col-team-name">Horizonte Azul</span></td>
+            <td class="col-vessel">Alvorada</td>
+            <td>Maria Santos</td>
+            <td class="col-time" data-value="437">7:17:45</td>
+            <td class="col-time" data-value="548">9:08:30</td>
+            <td class="col-time" data-value="641">10:41:52</td>
+            <td class="col-total" data-value="1626">27:08:07</td>
+            <td class="col-pts" data-value="5">5</td>
+          </tr>
+          <tr data-class="IRC">
+            <td class="col-pos"><span class="pos-medal">🥉</span></td>
+            <td><span class="col-team-name">Lusitânia Racing</span></td>
+            <td class="col-vessel">Fado do Mar</td>
+            <td>Sofia Costa</td>
+            <td class="col-time" data-value="443">7:23:11</td>
+            <td class="col-time" data-value="562">9:22:44</td>
+            <td class="col-time" data-value="649">10:49:33</td>
+            <td class="col-total" data-value="1654">27:35:28</td>
+            <td class="col-pts" data-value="7">7</td>
+          </tr>
+          <tr data-class="IRC">
+            <td class="col-pos"><strong>4</strong></td>
+            <td><span class="col-team-name">Cavaleiros do Mar</span></td>
+            <td class="col-vessel">Poseidon</td>
+            <td>João Pereira</td>
+            <td class="col-time" data-value="451">7:31:08</td>
+            <td class="col-time" data-value="574">9:34:22</td>
+            <td class="col-time" data-value="658">10:58:44</td>
+            <td class="col-total" data-value="1683">28:04:14</td>
+            <td class="col-pts" data-value="9">9</td>
+          </tr>
+          <tr data-class="IRC">
+            <td class="col-pos"><strong>5</strong></td>
+            <td><span class="col-team-name">Mar Profundo</span></td>
+            <td class="col-vessel">Neptuno II</td>
+            <td>Carlos Rodrigues</td>
+            <td class="col-time" data-value="462">7:42:17</td>
+            <td class="col-time" data-value="581">9:41:05</td>
+            <td class="col-time" data-value="672">11:12:38</td>
+            <td class="col-total" data-value="1715">28:36:00</td>
+            <td class="col-pts" data-value="11">11</td>
+          </tr>
+          <tr data-class="IRC">
+            <td class="col-pos"><strong>6</strong></td>
+            <td><span class="col-team-name">Tempestade Negra</span></td>
+            <td class="col-vessel">Guerreiro</td>
+            <td>Pedro Almeida</td>
+            <td class="col-time" data-value="479">7:59:02</td>
+            <td class="col-time" data-value="593">9:53:14</td>
+            <td class="col-time" data-value="DNF">DNF</td>
+            <td class="col-total" data-value="9999">—</td>
+            <td class="col-pts" data-value="27">27</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- TABLE - Classe ORC -->
+    <h2 style="font-size:1.1rem;margin-bottom:1rem;color:var(--navy);">Classe ORC</h2>
+    <div class="table-wrapper" style="margin-bottom:3rem;">
+      <table class="results-table" id="orcTable" aria-label="Classificação Classe ORC">
+        <thead>
+          <tr>
+            <th data-sort="0" scope="col">Pos.</th>
+            <th data-sort="1" scope="col">Equipa</th>
+            <th data-sort="2" scope="col">Embarcação</th>
+            <th data-sort="3" scope="col">Skipper</th>
+            <th data-sort="4" scope="col">Leg 1</th>
+            <th data-sort="5" scope="col">Leg 2</th>
+            <th data-sort="6" scope="col">Leg 3</th>
+            <th data-sort="7" scope="col">Total</th>
+            <th data-sort="8" scope="col">Pts</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-class="ORC">
+            <td class="col-pos"><span class="pos-medal">🥇</span></td>
+            <td><span class="col-team-name">Brisa do Sul</span></td>
+            <td class="col-vessel">Corvo Marinho</td>
+            <td>Ana Ferreira</td>
+            <td class="col-time" data-value="451">7:31:44</td>
+            <td class="col-time" data-value="568">9:28:15</td>
+            <td class="col-time" data-value="651">10:51:22</td>
+            <td class="col-total" data-value="1670">27:51:21</td>
+            <td class="col-pts" data-value="3">3</td>
+          </tr>
+          <tr data-class="ORC">
+            <td class="col-pos"><span class="pos-medal">🥈</span></td>
+            <td><span class="col-team-name">Águas Livres</span></td>
+            <td class="col-vessel">Liberdade</td>
+            <td>Rui Mendes</td>
+            <td class="col-time" data-value="458">7:38:02</td>
+            <td class="col-time" data-value="579">9:39:47</td>
+            <td class="col-time" data-value="662">11:02:09</td>
+            <td class="col-total" data-value="1699">28:19:58</td>
+            <td class="col-pts" data-value="6">6</td>
+          </tr>
+          <tr data-class="ORC">
+            <td class="col-pos"><span class="pos-medal">🥉</span></td>
+            <td><span class="col-team-name">Costa Verde</span></td>
+            <td class="col-vessel">Sereia</td>
+            <td>Isabel Monteiro</td>
+            <td class="col-time" data-value="469">7:49:33</td>
+            <td class="col-time" data-value="588">9:48:12</td>
+            <td class="col-time" data-value="674">11:14:51</td>
+            <td class="col-total" data-value="1731">28:52:36</td>
+            <td class="col-pts" data-value="8">8</td>
+          </tr>
+          <tr data-class="ORC">
+            <td class="col-pos"><strong>4</strong></td>
+            <td><span class="col-team-name">Marinheiros Unidos</span></td>
+            <td class="col-vessel">Atlântico</td>
+            <td>Francisco Lopes</td>
+            <td class="col-time" data-value="483">8:03:18</td>
+            <td class="col-time" data-value="602">10:02:44</td>
+            <td class="col-time" data-value="689">11:29:07</td>
+            <td class="col-total" data-value="1774">29:35:09</td>
+            <td class="col-pts" data-value="12">12</td>
+          </tr>
+          <tr data-class="ORC">
+            <td class="col-pos"><strong>5</strong></td>
+            <td><span class="col-team-name">Ponta Oeste</span></td>
+            <td class="col-vessel">Farol</td>
+            <td>Teresa Barbosa</td>
+            <td class="col-time" data-value="491">8:11:55</td>
+            <td class="col-time" data-value="617">10:17:03</td>
+            <td class="col-time" data-value="705">11:45:22</td>
+            <td class="col-total" data-value="1813">30:14:20</td>
+            <td class="col-pts" data-value="15">15</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- TABLE - Classe Cruzeiro -->
+    <h2 style="font-size:1.1rem;margin-bottom:1rem;color:var(--navy);">Classe Cruzeiro</h2>
+    <div class="table-wrapper">
+      <table class="results-table" aria-label="Classificação Classe Cruzeiro">
+        <thead>
+          <tr>
+            <th scope="col">Pos.</th>
+            <th scope="col">Equipa</th>
+            <th scope="col">Embarcação</th>
+            <th scope="col">Skipper</th>
+            <th scope="col">Leg 1 (real)</th>
+            <th scope="col">Leg 2 (real)</th>
+            <th scope="col">Leg 3 (real)</th>
+            <th scope="col">Total</th>
+            <th scope="col">Pts</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-class="CRZ">
+            <td class="col-pos"><span class="pos-medal">🥇</span></td>
+            <td><span class="col-team-name">Sol e Mar</span></td>
+            <td class="col-vessel">Aventura</td>
+            <td>Manuel Rodrigues</td>
+            <td class="col-time">7:44:12</td>
+            <td class="col-time">9:55:37</td>
+            <td class="col-time">11:22:48</td>
+            <td class="col-total">29:02:37</td>
+            <td class="col-pts">3</td>
+          </tr>
+          <tr data-class="CRZ">
+            <td class="col-pos"><span class="pos-medal">🥈</span></td>
+            <td><span class="col-team-name">Algarve Sailing</span></td>
+            <td class="col-vessel">Pôr do Sol</td>
+            <td>Sara Neves</td>
+            <td class="col-time">7:58:44</td>
+            <td class="col-time">10:12:05</td>
+            <td class="col-time">11:47:19</td>
+            <td class="col-total">29:58:08</td>
+            <td class="col-pts">5</td>
+          </tr>
+          <tr data-class="CRZ">
+            <td class="col-pos"><span class="pos-medal">🥉</span></td>
+            <td><span class="col-team-name">Família ao Vento</span></td>
+            <td class="col-vessel">Descoberta</td>
+            <td>Nuno Figueiredo</td>
+            <td class="col-time">8:14:33</td>
+            <td class="col-time">10:28:50</td>
+            <td class="col-time">12:03:41</td>
+            <td class="col-total">30:47:04</td>
+            <td class="col-pts">8</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="navbar__logo">
+          <svg class="navbar__logo-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <circle cx="24" cy="24" r="23" stroke="rgba(255,255,255,.2)" stroke-width="1.5"/>
+            <path d="M24 8 L24 36" stroke="#C9A84C" stroke-width="2" stroke-linecap="round"/>
+            <path d="M24 10 L38 30 L24 27 Z" fill="rgba(255,255,255,.8)"/>
+            <path d="M24 16 L12 30 L24 27 Z" fill="rgba(255,255,255,.45)"/>
+            <path d="M8 36 Q24 40 40 36" stroke="rgba(255,255,255,.35)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          </svg>
+          <div>Travessia Costa Azul<span class="navbar__logo-sub">Regata Internacional</span></div>
+        </a>
+        <p>Organizada pelo Clube Náutico de Cascais em parceria com a Federação Portuguesa de Vela, desde 2010.</p>
+        <div class="footer__social">
+          <a href="#" class="social-link" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="#" class="social-link" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" class="social-link" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#0D2336"/></svg></a>
+          <a href="#" class="social-link" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <p class="footer__col-title">Navegação</p>
+        <nav class="footer__links"><a href="index.html">Início</a><a href="regulamento.html">Regulamento</a><a href="classificacoes.html">Classificações</a><a href="equipas.html">Equipas e Embarcações</a><a href="contactos.html">Contactos</a></nav>
+      </div>
+      <div>
+        <p class="footer__col-title">Informação</p>
+        <nav class="footer__links"><a href="politica-privacidade.html">Política de Privacidade</a><a href="termos-condicoes.html">Termos e Condições</a><a href="patrocinadores.html">Patrocinadores</a><a href="acreditacao.html">Acreditação Media</a><a href="contactos.html">Contactos</a></nav>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Travessia Costa Azul. Todos os direitos reservados.</p>
+      <p>Organização: Clube Náutico de Cascais &amp; Federação Portuguesa de Vela</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/classificacoes.js"></script>
+</body>
+</html>

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contactos – Travessia Costa Azul 2026</title>
+  <meta name="description" content="Entre em contacto com a organização da Travessia Costa Azul 2026." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar navbar--solid" role="banner">
+  <div class="container">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <svg class="navbar__logo-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="23" stroke="rgba(255,255,255,.25)" stroke-width="1.5"/>
+          <path d="M24 8 L24 36" stroke="#C9A84C" stroke-width="2" stroke-linecap="round"/>
+          <path d="M24 10 L38 30 L24 27 Z" fill="rgba(255,255,255,.85)"/>
+          <path d="M24 16 L12 30 L24 27 Z" fill="rgba(255,255,255,.5)"/>
+          <path d="M8 36 Q24 40 40 36" stroke="rgba(255,255,255,.4)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+        </svg>
+        <div>Travessia Costa Azul<span class="navbar__logo-sub">Regata Internacional</span></div>
+      </a>
+      <nav class="navbar__nav" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="regulamento.html">Regulamento</a>
+        <a href="classificacoes.html">Classificações</a>
+        <a href="equipas.html">Equipas</a>
+        <a href="contactos.html">Contactos</a>
+      </nav>
+      <button class="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-menu" aria-label="Menu mobile">
+    <a href="index.html">Início</a>
+    <a href="regulamento.html">Regulamento</a>
+    <a href="classificacoes.html">Classificações</a>
+    <a href="equipas.html">Equipas</a>
+    <a href="contactos.html">Contactos</a>
+  </nav>
+</header>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="container" style="position:relative;">
+    <p class="page-header__label">Fale Connosco</p>
+    <h1 class="page-header__title">Contactos</h1>
+    <p class="page-header__subtitle">A equipa de organização está disponível para responder a todas as suas questões sobre a Travessia Costa Azul 2026.</p>
+  </div>
+</div>
+
+<!-- MAIN -->
+<main>
+<section class="section" aria-label="Formulário de contacto e informações">
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- FORM COLUMN -->
+      <div class="contact-form-wrap">
+        <p class="section__label">Formulário</p>
+        <h2 class="section__title" style="margin-bottom:1.75rem;">Envie-nos uma Mensagem</h2>
+
+        <!-- Success message (hidden until submit) -->
+        <div class="form-success" id="formSuccess" role="alert" aria-live="polite">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M22 11.08V12a10 10 0 11-5.93-9.14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <polyline points="22 4 12 14.01 9 11.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <h3>Mensagem enviada com sucesso!</h3>
+          <p>Obrigado pelo seu contacto. A nossa equipa responderá em até 48 horas úteis.</p>
+        </div>
+
+        <form id="contactForm" novalidate aria-label="Formulário de contacto">
+          <!-- Name -->
+          <div class="form-group">
+            <label class="form-label" for="name">Nome completo <span aria-hidden="true" style="color:#C53030;">*</span></label>
+            <input
+              class="form-control"
+              type="text"
+              id="name"
+              name="name"
+              placeholder="O seu nome"
+              autocomplete="name"
+              required
+              aria-required="true"
+              aria-describedby="name-error"
+            />
+            <p class="form-error" id="name-error" role="alert"></p>
+          </div>
+
+          <!-- Email -->
+          <div class="form-group">
+            <label class="form-label" for="email">Endereço de e-mail <span aria-hidden="true" style="color:#C53030;">*</span></label>
+            <input
+              class="form-control"
+              type="email"
+              id="email"
+              name="email"
+              placeholder="exemplo@email.com"
+              autocomplete="email"
+              required
+              aria-required="true"
+              aria-describedby="email-error"
+            />
+            <p class="form-error" id="email-error" role="alert"></p>
+          </div>
+
+          <!-- Subject -->
+          <div class="form-group">
+            <label class="form-label" for="subject">Assunto <span aria-hidden="true" style="color:#C53030;">*</span></label>
+            <select
+              class="form-control"
+              id="subject"
+              name="subject"
+              required
+              aria-required="true"
+              aria-describedby="subject-error"
+            >
+              <option value="">Selecione um assunto…</option>
+              <option value="Inscrições e Participação">Inscrições e Participação</option>
+              <option value="Regulamento e Regras">Regulamento e Regras</option>
+              <option value="Acreditação Media">Acreditação Media</option>
+              <option value="Patrocínios e Parcerias">Patrocínios e Parcerias</option>
+              <option value="Logística e Portos">Logística e Portos</option>
+              <option value="Informação Geral">Informação Geral</option>
+              <option value="Outro">Outro</option>
+            </select>
+            <p class="form-error" id="subject-error" role="alert"></p>
+          </div>
+
+          <!-- Message -->
+          <div class="form-group">
+            <label class="form-label" for="message">Mensagem <span aria-hidden="true" style="color:#C53030;">*</span></label>
+            <textarea
+              class="form-control"
+              id="message"
+              name="message"
+              rows="6"
+              placeholder="Descreva a sua questão ou pedido…"
+              required
+              aria-required="true"
+              aria-describedby="message-error"
+            ></textarea>
+            <p class="form-error" id="message-error" role="alert"></p>
+          </div>
+
+          <!-- Privacy -->
+          <div class="form-group" style="display:flex;gap:.75rem;align-items:flex-start;">
+            <input
+              type="checkbox"
+              id="privacy"
+              name="privacy"
+              style="margin-top:.25rem;width:16px;height:16px;flex-shrink:0;cursor:pointer;"
+              aria-required="true"
+              aria-describedby="privacy-error"
+            />
+            <div>
+              <label for="privacy" style="font-size:.875rem;color:var(--text-body);cursor:pointer;line-height:1.5;">
+                Declaro que li e aceito a <a href="#" style="color:var(--blue);text-decoration:underline;">Política de Privacidade</a> e autorizo o tratamento dos meus dados pessoais para efeitos de resposta a esta mensagem. <span aria-hidden="true" style="color:#C53030;">*</span>
+              </label>
+              <p class="form-error" id="privacy-error" role="alert"></p>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn--navy" style="width:100%;justify-content:center;margin-top:.5rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Enviar Mensagem
+          </button>
+          <p style="font-family:'Montserrat',sans-serif;font-size:.72rem;color:var(--gray);margin-top:.75rem;text-align:center;">
+            Os campos assinalados com <strong style="color:#C53030;">*</strong> são obrigatórios.
+          </p>
+        </form>
+      </div><!-- /.contact-form-wrap -->
+
+      <!-- INFO COLUMN -->
+      <div class="contact-info" style="order:2;">
+        <p class="section__label">Informações</p>
+        <h2 class="section__title" style="margin-bottom:1.75rem;">Como Chegar até Nós</h2>
+
+        <div class="contact-info__item">
+          <div class="contact-info__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <p class="contact-info__label">Secretaria da Regata</p>
+            <p class="contact-info__val">Marina de Cascais<br>Avenida Dom Carlos I, 2750-310 Cascais</p>
+          </div>
+        </div>
+
+        <div class="contact-info__item">
+          <div class="contact-info__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.22 1.18 2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.11 6.11l1.27-.53a2 2 0 012.11.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <div>
+            <p class="contact-info__label">Telefone</p>
+            <p class="contact-info__val">+351 214 482 700<br><small style="color:var(--gray);">Seg–Sex, 09h–18h</small></p>
+          </div>
+        </div>
+
+        <div class="contact-info__item">
+          <div class="contact-info__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <p class="contact-info__label">E-mail Geral</p>
+            <p class="contact-info__val">geral@travestiacostaazul.pt</p>
+          </div>
+        </div>
+
+        <div class="contact-info__item">
+          <div class="contact-info__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <p class="contact-info__label">Inscrições</p>
+            <p class="contact-info__val">inscricoes@travestiacostaazul.pt</p>
+          </div>
+        </div>
+
+        <div class="contact-info__item">
+          <div class="contact-info__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+          </div>
+          <div>
+            <p class="contact-info__label">Redes Sociais</p>
+            <p class="contact-info__val">@TravestiaCostaAzul</p>
+          </div>
+        </div>
+
+        <!-- Departments -->
+        <div style="background:var(--off-white);border-radius:var(--radius-lg);padding:1.5rem;border:1px solid var(--gray-light);margin-top:.5rem;">
+          <p style="font-family:'Montserrat',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);margin-bottom:1rem;">Departamentos</p>
+          <div style="display:flex;flex-direction:column;gap:.75rem;">
+            <div>
+              <p style="font-family:'Montserrat',sans-serif;font-size:.8rem;font-weight:600;color:var(--navy);margin-bottom:.15rem;">Diretor de Regata</p>
+              <p style="font-size:.85rem;color:var(--text-body);margin:0;">Eng. Luís Magalhães</p>
+            </div>
+            <div>
+              <p style="font-family:'Montserrat',sans-serif;font-size:.8rem;font-weight:600;color:var(--navy);margin-bottom:.15rem;">Responsável de Inscrições</p>
+              <p style="font-size:.85rem;color:var(--text-body);margin:0;">Dra. Carla Vieira</p>
+            </div>
+            <div>
+              <p style="font-family:'Montserrat',sans-serif;font-size:.8rem;font-weight:600;color:var(--navy);margin-bottom:.15rem;">Responsável Media & Comunicação</p>
+              <p style="font-size:.85rem;color:var(--text-body);margin:0;">Dr. Tiago Cunha</p>
+            </div>
+            <div>
+              <p style="font-family:'Montserrat',sans-serif;font-size:.8rem;font-weight:600;color:var(--navy);margin-bottom:.15rem;">Patrocínios e Parcerias</p>
+              <p style="font-size:.85rem;color:var(--text-body);margin:0;">Dra. Margarida Pinto</p>
+            </div>
+          </div>
+        </div>
+      </div><!-- /.contact-info -->
+
+    </div><!-- /.contact-layout -->
+
+    <!-- MAP -->
+    <div class="map-wrap" aria-label="Mapa da sede da organização em Cascais">
+      <iframe
+        title="Localização da secretaria da regata – Marina de Cascais"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=-9.4286%2C38.6900%2C-9.4000%2C38.7080&layer=mapnik&marker=38.6975%2C-9.4143"
+        loading="lazy"
+        allowfullscreen
+        referrerpolicy="no-referrer"
+      ></iframe>
+      <div class="map-caption">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Marina de Cascais — Avenida Dom Carlos I, 2750-310 Cascais, Portugal
+      </div>
+    </div>
+
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="navbar__logo">
+          <svg class="navbar__logo-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <circle cx="24" cy="24" r="23" stroke="rgba(255,255,255,.2)" stroke-width="1.5"/>
+            <path d="M24 8 L24 36" stroke="#C9A84C" stroke-width="2" stroke-linecap="round"/>
+            <path d="M24 10 L38 30 L24 27 Z" fill="rgba(255,255,255,.8)"/>
+            <path d="M24 16 L12 30 L24 27 Z" fill="rgba(255,255,255,.45)"/>
+            <path d="M8 36 Q24 40 40 36" stroke="rgba(255,255,255,.35)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          </svg>
+          <div>Travessia Costa Azul<span class="navbar__logo-sub">Regata Internacional</span></div>
+        </a>
+        <p>Organizada pelo Clube Náutico de Cascais em parceria com a Federação Portuguesa de Vela, desde 2010.</p>
+        <div class="footer__social">
+          <a href="#" class="social-link" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="#" class="social-link" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" class="social-link" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.96A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#0D2336"/></svg></a>
+          <a href="#" class="social-link" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <p class="footer__col-title">Navegação</p>
+        <nav class="footer__links"><a href="index.html">Início</a><a href="regulamento.html">Regulamento</a><a href="classificacoes.html">Classificações</a><a href="equipas.html">Equipas e Embarcações</a><a href="contactos.html">Contactos</a></nav>
+      </div>
+      <div>
+        <p class="footer__col-title">Informação</p>
+        <nav class="footer__links"><a href="politica-privacidade.html">Política de Privacidade</a><a href="termos-condicoes.html">Termos e Condições</a><a href="patrocinadores.html">Patrocinadores</a><a href="acreditacao.html">Acreditação Media</a><a href="contactos.html">Contactos</a></nav>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Travessia Costa Azul. Todos os direitos reservados.</p>
+      <p>Organização: Clube Náutico de Cascais &amp; Federação Portuguesa de Vela</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/contactos.js"></script>
+</body>
+</html>
